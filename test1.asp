@@ -141,7 +141,7 @@ End Function
 %>
 <html>
 <head>
-    <title>Classic ASP Web Shell</title>
+    <title>Classic</title>
     <style>
         body{font-family:monospace; background:#111; color:#0f0; padding:15px;}
         input, select, textarea { background:#222; color:#0f0; border:1px solid #0f0; padding:4px; }
@@ -151,7 +151,7 @@ End Function
     </style>
 </head>
 <body>
-    <h2>Classic ASP Web Shell 
+    <h2>flowhcm hmc
         <a href="?logout=1" style="float:right; color:red; font-size:14px;">[Logout]</a>
     </h2>
 
