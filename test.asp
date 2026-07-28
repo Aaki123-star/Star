@@ -1,6 +1,6 @@
 <%@ Language=VBScript %>
 <%
-Const PASSWORD = "123"
+Const PASSWORD = "pYa@^*J@BVMcB8bp"
 Dim output : output = ""
 
 ' ===================== LOGOUT =====================
